@@ -1,0 +1,30 @@
+{
+  "max_send_per_call": {
+    "description": "【发送】单次最多直发图片数",
+    "hint": "限制单次搜图直接发往群聊/私聊的上限张数，防止刷屏（默认 3，范围 1~5）。",
+    "obvious_hint": true,
+    "type": "int",
+    "default": 3
+  },
+  "max_preview_images": {
+    "description": "【视觉】先看后选模式最多附带预览图数",
+    "hint": "当 send_to_chat=False 时，最多向模型返回几张多模态预览图供核验水印/内容（默认 3，范围 0~5；设 0 则仅返回纯文本元数据）。",
+    "obvious_hint": true,
+    "type": "int",
+    "default": 3
+  },
+  "request_timeout_s": {
+    "description": "【网络】搜图与验图超时（秒）",
+    "hint": "单张候选图下载校验的超时上限（默认 12 秒，范围 5~30）。",
+    "obvious_hint": true,
+    "type": "int",
+    "default": 12
+  },
+  "cache_dir": {
+    "description": "【存储】临时图片缓存目录（可选）",
+    "hint": "留空则自动使用环境变量 ASTRBOT_WEB_IMAGE_CACHE_DIR 或 AstrBot 插件数据目录（StarTools.get_data_dir）。",
+    "obvious_hint": true,
+    "type": "string",
+    "default": ""
+  }
+}

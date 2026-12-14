@@ -1,0 +1,13 @@
+name: astrbot_plugin_web_image_search
+display_name: "全网淘图"
+desc: 零 Key 多源网络搜图插件（百度图片 / 中文维基与 Wikimedia Commons / Wallhaven / Openverse），支持逐跳防 SSRF 验图、先看后选视觉预览与按需一步直发 QQ，专为 web_fact_checker 联网搜索子代理设计。
+version: "1.1.0"
+author: "zjj1280637679-ship-it"
+repo: "https://github.com/zjj1280637679-ship-it/astrbot_plugin_web_image_search"
+astrbot_version: ">=4.29.4"
+tags:
+  - image
+  - search
+  - multimodal
+  - tools
+  - subagent
